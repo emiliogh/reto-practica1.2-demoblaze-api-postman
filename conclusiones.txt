@@ -1,0 +1,13 @@
+CONCLUSIONES
+
+1. Se implementaron pruebas automatizadas para validar los servicios de creación de usuario y autenticación de la plataforma Demoblaze.
+
+2. La ejecución de las pruebas permitió verificar el correcto funcionamiento de los endpoints expuestos por la API.
+
+3. Se validó satisfactoriamente la creación de usuarios mediante peticiones HTTP POST hacia el servicio de registro.
+
+4. Se comprobó la autenticación exitosa utilizando credenciales válidas, obteniendo como resultado un token de acceso generado por la API.
+
+4. Se validó los mensajes de error por credenciales inválidas.
+
+5. El uso de Postman permitió automatizar validaciones funcionales de los servicios, verificando el comportamiento de los endpoints.
